@@ -24,4 +24,4 @@ EnvTrack CLI is a powerful command-line interface tool for managing and tracking
 
 ## Getting Help
 
-If you encounter any issues or have questions not covered in this wiki, please [open an issue](https://github.com/yourusername/envtrack-cli/issues) on our GitHub repository.
+If you encounter any issues or have questions not covered in this wiki, please [open an issue](https://github.com/envtrack/envtrack-cli/issues) on our GitHub repository.
