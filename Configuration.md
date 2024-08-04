@@ -26,14 +26,6 @@ You can set default values for various options:
 envtrack configure set default_format yaml
 ```
 
-### Set API Endpoint
-
-If you need to use a different API endpoint:
-
-```bash
-envtrack configure set api_endpoint https://your-custom-endpoint.com
-```
-
 ## Configuration File
 
 EnvTrack CLI stores its configuration in `~/.envtrack-cli/config.yaml`. You can manually edit this file, but it's recommended to use the `envtrack configure` command to make changes.
