@@ -35,7 +35,6 @@ EnvTrack CLI stores its configuration in `~/.envtrack-cli/config.yaml`. You can 
 You can also use environment variables to override settings:
 
 - `ENVTRACK_FORMAT`: Set the output format
-- `ENVTRACK_API_ENDPOINT`: Set the API endpoint
 
 Example:
 ```bash
