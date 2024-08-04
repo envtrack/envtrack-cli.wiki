@@ -14,6 +14,7 @@ Supported formats:
 - json (default)
 - yaml
 - csv
+- bash
 
 ## Default Settings
 
