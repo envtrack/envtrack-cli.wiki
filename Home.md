@@ -6,7 +6,7 @@ EnvTrack CLI is a powerful command-line interface tool for managing and tracking
 
 - [Getting Started](Getting-Started)
   - [Installation](Getting-Started#installation)
-  - [Authentication](Authentication)
+  - [Authentication](Getting-Started#authentication)
 - [Usage Guide](Usage-Guide)
 - [Configuration](Configuration)
 - [API Reference](API-Reference)
