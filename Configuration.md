@@ -23,7 +23,13 @@ You can set default values for various options:
 ### Set Default Output Format
 
 ```bash
-envtrack configure set default_format yaml
+envtrack configure set format yaml
+```
+
+### Set Api key without auth
+
+```bash
+envtrack configure set auth_token value
 ```
 
 ## Configuration File
